@@ -12,12 +12,33 @@ A digital artist turned full-stack developer. Before software, my world was phot
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Samz6293/ph-assignment-8-client">
+      <a href="https://bagit-smz.vercel.app/">
+        <img src="assets/hero-bagit.png" alt="Bagit" width="100%" />
+      </a>
+      <h3>Bagit</h3>
+      <p>Waste collection and recycling platform: request a pickup, pay the weighed price by Stripe, and track it through customer, operator and admin dashboards. Includes a Gemini-powered helper.</p>
+      <p><b>Next.js • shadcn/ui • Better Auth • MongoDB • Stripe</b></p>
+      <p><a href="https://bagit-smz.vercel.app/">Live</a> • <a href="https://github.com/Samz6293/bagit-client">Client</a> • <a href="https://github.com/Samz6293/bagit-server">Server</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ph-assignment-9-smz.vercel.app">
+        <img src="assets/hero-pizzahub.png" alt="PizzaHub" width="100%" />
+      </a>
+      <h3>PizzaHub</h3>
+      <p>Pizza ordering platform for local pizzerias, with customer, vendor and admin dashboards and a Stripe-powered Premium plan for vendors.</p>
+      <p><b>Next.js • shadcn/ui • Better Auth • MongoDB • Stripe</b></p>
+      <p><a href="https://ph-assignment-9-smz.vercel.app">Live</a> • <a href="https://github.com/Samz6293/ph-assignment-9-client">Client</a> • <a href="https://github.com/Samz6293/ph-assignment-9-server">Server</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://beacon-samz.vercel.app/">
         <img src="assets/hero-beacon.png" alt="Beacon" width="100%" />
       </a>
       <h3>Beacon</h3>
       <p>Community board to find, host and join social service events across Bangladesh, with light and dark themes.</p>
       <p><b>Next.js • shadcn/ui • Better Auth • MongoDB</b></p>
+      <p><a href="https://beacon-samz.vercel.app/">Live</a> • <a href="https://github.com/Samz6293/ph-assignment-8-client">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Samz6293/ph-assignment-7">
@@ -26,24 +47,7 @@ A digital artist turned full-stack developer. Before software, my world was phot
       <h3>বাজার দর (BazarDor)</h3>
       <p>Bangladeshi grocery price tracker showing daily market prices and trends by category.</p>
       <p><b>Next.js • HeroUI • Better Auth • MongoDB</b></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/samz6293/overwatch-nextjs">
-        <img src="assets/hero-overwatch-nextjs.png" alt="Overwatch Showcase" width="100%" />
-      </a>
-      <h3>Overwatch Heroes</h3>
-      <p>A nextjs website helping newer players know about overwatch and it's heroes</p>
-      <p><b>Next.js • Tailwind CSS • Typescript</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Samz6293/liverpool-react">
-        <img src="assets/hero-liverpool-react.png" alt="Liverpool React" width="100%" />
-      </a>
-      <h3>Liverpool FC Hub</h3>
-      <p>Dynamic fan dashboard exploring component-driven state and styling.</p>
-      <p><b>React • Tailwind CSS • Typescript</b></p>
+      <p><a href="https://github.com/Samz6293/ph-assignment-7">Code</a></p>
     </td>
   </tr>
 </table>
